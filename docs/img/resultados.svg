@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-label="Tempo sem resposta por teste, em segundos">
+<defs><marker id="seta-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1a7f37"/></marker></defs>
+<rect width="900" height="380" fill="#ffffff"/>
+<text x="30" y="40" font-size="20" font-weight="700" fill="#191919" text-anchor="start">Ajustar o OSPF reduziu a falha silenciosa de 31,9 s para 4,4 s</text>
+<text x="30" y="64" font-size="13" font-weight="400" fill="#666666" text-anchor="start">Tempo sem resposta por teste · ping a cada 100 ms · pacotes perdidos × 0,1 s</text>
+<line x1="330.0" y1="90" x2="330.0" y2="326" stroke="#e1e4e8" stroke-width="1"/>
+<text x="330.0" y="346" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">0 s</text>
+<line x1="478.6" y1="90" x2="478.6" y2="326" stroke="#e1e4e8" stroke-width="1"/>
+<text x="478.57142857142856" y="346" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">10 s</text>
+<line x1="627.1" y1="90" x2="627.1" y2="326" stroke="#e1e4e8" stroke-width="1"/>
+<text x="627.1428571428571" y="346" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">20 s</text>
+<line x1="775.7" y1="90" x2="775.7" y2="326" stroke="#e1e4e8" stroke-width="1"/>
+<text x="775.7142857142858" y="346" font-size="12" font-weight="400" fill="#666666" text-anchor="middle">30 s</text>
+<text x="316" y="123.5" font-size="13" font-weight="500" fill="#191919" text-anchor="end">1 · Link cai do lado do R1</text>
+<path d="M330 108.0H342.3Q346.3 108.0 346.3 112.0V126.0Q346.3 130.0 342.3 130.0H330Z" fill="#257de0"/>
+<text x="354.34285714285716" y="123.5" font-size="13" font-weight="600" fill="#191919" text-anchor="start">1,1 s</text>
+<text x="316" y="169.5" font-size="13" font-weight="500" fill="#191919" text-anchor="end">1B · Falha silenciosa, OSPF padrão</text>
+<path d="M330 154.0H799.9Q803.9 154.0 803.9 158.0V172.0Q803.9 176.0 799.9 176.0H330Z" fill="#257de0"/>
+<text x="811.9428571428571" y="169.5" font-size="13" font-weight="600" fill="#191919" text-anchor="start">31,9 s</text>
+<text x="316" y="215.5" font-size="13" font-weight="500" fill="#191919" text-anchor="end">2 · Falha silenciosa, OSPF ajustado</text>
+<path d="M330 200.0H391.4Q395.4 200.0 395.4 204.0V218.0Q395.4 222.0 391.4 222.0H330Z" fill="#257de0"/>
+<text x="403.37142857142857" y="215.5" font-size="13" font-weight="600" fill="#191919" text-anchor="start">4,4 s</text>
+<text x="316" y="261.5" font-size="13" font-weight="500" fill="#191919" text-anchor="end">3 · R1 desligado (VRRP + OSPF)</text>
+<path d="M330 246.0H376.5Q380.5 246.0 380.5 250.0V264.0Q380.5 268.0 376.5 268.0H330Z" fill="#257de0"/>
+<text x="388.51428571428573" y="261.5" font-size="13" font-weight="600" fill="#191919" text-anchor="start">3,4 s</text>
+<text x="316" y="307.5" font-size="13" font-weight="500" fill="#191919" text-anchor="end">4 · R1 volta (preempção)</text>
+<text x="338" y="307.5" font-size="13" font-weight="600" fill="#191919" text-anchor="start">0 s · nenhum pacote perdido</text>
+<line x1="330" y1="90" x2="330" y2="326" stroke="#8c959f" stroke-width="1"/>
+<text x="30" y="362" font-size="12" font-weight="400" fill="#666666" text-anchor="start">Fonte: medições do lab em 02/12/2026 (MikroTik CHR 7.24.7 em VirtualBox).</text>
+</svg>

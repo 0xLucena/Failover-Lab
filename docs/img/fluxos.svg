@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 470" width="1400" height="470" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-label="Caminho do tráfego em três situações: normal, MPLS em falha e R1 desligado">
+<defs><marker id="seta-ok" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1a7f37"/></marker></defs>
+<rect width="1400" height="470" fill="#ffffff"/>
+<text x="30" y="40" font-size="22" font-weight="700" fill="#1f2328" text-anchor="start">Por onde o tráfego passa em cada situação</text>
+<text x="30" y="64" font-size="13" font-weight="400" fill="#57606a" text-anchor="start">Linha verde com seta = caminho ativo da matriz para a filial. X vermelho = o que falhou.</text>
+<rect x="30" y="90" width="430" height="360" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.25"/>
+<text x="50" y="122" font-size="16" font-weight="700" fill="#1f2328" text-anchor="start">1 · Normal</text>
+<rect x="48" y="240" width="84" height="40" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.25"/>
+<text x="90" y="258" font-size="11.5" font-weight="600" fill="#1f2328" text-anchor="middle">LAN</text>
+<text x="90" y="273" font-size="11.5" font-weight="400" fill="#57606a" text-anchor="middle">matriz</text>
+<rect x="388" y="240" width="64" height="40" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.25"/>
+<text x="420" y="258" font-size="11.5" font-weight="600" fill="#1f2328" text-anchor="middle">LAN</text>
+<text x="420" y="273" font-size="11.5" font-weight="400" fill="#57606a" text-anchor="middle">filial</text>
+<path d="M132 252L178 206" fill="none" stroke="#8c959f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1"/>
+<path d="M132 268L178 314" fill="none" stroke="#8c959f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1"/>
+<path d="M222 208L323 252" fill="none" stroke="#1f6feb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1"/>
+<path d="M222 312L323 268" fill="none" stroke="#7c3aed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1" stroke-dasharray="8 6"/>
+<path d="M367 260L388 260" fill="none" stroke="#8c959f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1"/>
+<text x="282.5" y="216.0" font-size="11.5" font-weight="600" fill="#1f6feb" text-anchor="middle">MPLS · 10</text>
+<text x="282.5" y="316.0" font-size="11.5" font-weight="600" fill="#7c3aed" text-anchor="middle">VPN · 100</text>
+<path d="M120 234Q150 186 174 188" fill="none" stroke="#1a7f37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1" marker-end="url(#seta-ok)"/>
+<path d="M214 174Q272.5 160 335 230" fill="none" stroke="#1a7f37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1" marker-end="url(#seta-ok)"/>
+<path d="M359 234Q385 220 412 234" fill="none" stroke="#1a7f37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1" marker-end="url(#seta-ok)"/>
+<circle cx="200" cy="200" r="22" fill="#0b4f9c"/>
+<text x="200" y="205" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">R1</text>
+<circle cx="200" cy="320" r="22" fill="#0b4f9c"/>
+<text x="200" y="325" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">R2</text>
+<circle cx="345" cy="260" r="22" fill="#0b4f9c"/>
+<text x="345" y="265" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">R3</text>
+<text x="200" y="168" font-size="11.5" font-weight="600" fill="#57606a" text-anchor="middle">VRRP master</text>
+<text x="200" y="360" font-size="11.5" font-weight="600" fill="#57606a" text-anchor="middle">backup</text>
+<text x="50" y="388" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">O OSPF escolhe o MPLS (custo 10 &lt; 100).</text>
+<text x="50" y="405" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">O R1 é o gateway da matriz (VRRP master).</text>
+<text x="50" y="422" font-size="12.5" font-weight="600" fill="#57606a" text-anchor="start">A VPN fica de prontidão, sem tráfego.</text>
+<rect x="485" y="90" width="430" height="360" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.25"/>
+<text x="505" y="122" font-size="16" font-weight="700" fill="#1f2328" text-anchor="start">2 · MPLS em falha</text>
+<rect x="503" y="240" width="84" height="40" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.25"/>
+<text x="545" y="258" font-size="11.5" font-weight="600" fill="#1f2328" text-anchor="middle">LAN</text>
+<text x="545" y="273" font-size="11.5" font-weight="400" fill="#57606a" text-anchor="middle">matriz</text>
+<rect x="843" y="240" width="64" height="40" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.25"/>
+<text x="875" y="258" font-size="11.5" font-weight="600" fill="#1f2328" text-anchor="middle">LAN</text>
+<text x="875" y="273" font-size="11.5" font-weight="400" fill="#57606a" text-anchor="middle">filial</text>
+<path d="M587 252L633 206" fill="none" stroke="#8c959f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1"/>
+<path d="M587 268L633 314" fill="none" stroke="#8c959f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1"/>
+<path d="M677 208L778 252" fill="none" stroke="#1f6feb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1"/>
+<path d="M677 312L778 268" fill="none" stroke="#7c3aed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1" stroke-dasharray="8 6"/>
+<path d="M822 260L843 260" fill="none" stroke="#8c959f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1"/>
+<text x="737.5" y="216.0" font-size="11.5" font-weight="600" fill="#1f6feb" text-anchor="middle">MPLS · 10</text>
+<text x="737.5" y="316.0" font-size="11.5" font-weight="600" fill="#7c3aed" text-anchor="middle">VPN · 100</text>
+<path d="M575 234Q605 186 629 188" fill="none" stroke="#1a7f37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1" marker-end="url(#seta-ok)"/>
+<path d="M655 230V288" fill="none" stroke="#1a7f37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1" marker-end="url(#seta-ok)"/>
+<text x="667" y="264.0" font-size="11.5" font-weight="600" fill="#1a7f37" text-anchor="start">via LAN</text>
+<path d="M669 346Q727.5 360 790 290" fill="none" stroke="#1a7f37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1" marker-end="url(#seta-ok)"/>
+<path d="M814 286Q840 300 867 286" fill="none" stroke="#1a7f37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1" marker-end="url(#seta-ok)"/>
+<circle cx="727.5" cy="230.0" r="15" fill="#ffffff"/>
+<path d="M716.5 219.0L738.5 241.0M738.5 219.0L716.5 241.0" fill="none" stroke="#cf222e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1"/>
+<circle cx="655" cy="200" r="22" fill="#0b4f9c"/>
+<text x="655" y="205" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">R1</text>
+<circle cx="655" cy="320" r="22" fill="#0b4f9c"/>
+<text x="655" y="325" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">R2</text>
+<circle cx="800" cy="260" r="22" fill="#0b4f9c"/>
+<text x="800" y="265" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">R3</text>
+<text x="655" y="168" font-size="11.5" font-weight="600" fill="#57606a" text-anchor="middle">VRRP master</text>
+<text x="655" y="360" font-size="11.5" font-weight="600" fill="#57606a" text-anchor="middle">backup</text>
+<text x="505" y="388" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">O R1 segue como gateway e repassa ao R2,</text>
+<text x="505" y="405" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">que leva o tráfego pela VPN.</text>
+<text x="505" y="422" font-size="12.5" font-weight="600" fill="#57606a" text-anchor="start">Medido: 1,1 s (link cai no R1); 31,9 s → 4,4 s</text>
+<text x="505" y="439" font-size="12.5" font-weight="600" fill="#57606a" text-anchor="start">(falha silenciosa, OSPF padrão → ajustado).</text>
+<rect x="940" y="90" width="430" height="360" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.25"/>
+<text x="960" y="122" font-size="16" font-weight="700" fill="#1f2328" text-anchor="start">3 · R1 desligado</text>
+<rect x="958" y="240" width="84" height="40" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.25"/>
+<text x="1000" y="258" font-size="11.5" font-weight="600" fill="#1f2328" text-anchor="middle">LAN</text>
+<text x="1000" y="273" font-size="11.5" font-weight="400" fill="#57606a" text-anchor="middle">matriz</text>
+<rect x="1298" y="240" width="64" height="40" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.25"/>
+<text x="1330" y="258" font-size="11.5" font-weight="600" fill="#1f2328" text-anchor="middle">LAN</text>
+<text x="1330" y="273" font-size="11.5" font-weight="400" fill="#57606a" text-anchor="middle">filial</text>
+<path d="M1042 252L1088 206" fill="none" stroke="#8c959f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1"/>
+<path d="M1042 268L1088 314" fill="none" stroke="#8c959f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1"/>
+<path d="M1132 208L1233 252" fill="none" stroke="#1f6feb" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1"/>
+<path d="M1132 312L1233 268" fill="none" stroke="#7c3aed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1" stroke-dasharray="8 6"/>
+<path d="M1277 260L1298 260" fill="none" stroke="#8c959f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1"/>
+<text x="1192.5" y="216.0" font-size="11.5" font-weight="600" fill="#1f6feb" text-anchor="middle">MPLS · 10</text>
+<text x="1192.5" y="316.0" font-size="11.5" font-weight="600" fill="#7c3aed" text-anchor="middle">VPN · 100</text>
+<path d="M1030 286Q1060 334 1084 332" fill="none" stroke="#1a7f37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1" marker-end="url(#seta-ok)"/>
+<path d="M1124 346Q1182.5 360 1245 290" fill="none" stroke="#1a7f37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1" marker-end="url(#seta-ok)"/>
+<path d="M1269 286Q1295 300 1322 286" fill="none" stroke="#1a7f37" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1" marker-end="url(#seta-ok)"/>
+<circle cx="1110" cy="200" r="22" fill="#c9d1d9"/>
+<text x="1110" y="205" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">R1</text>
+<circle cx="1110" cy="320" r="22" fill="#0b4f9c"/>
+<text x="1110" y="325" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">R2</text>
+<circle cx="1255" cy="260" r="22" fill="#0b4f9c"/>
+<text x="1255" y="265" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">R3</text>
+<text x="1110" y="168" font-size="11.5" font-weight="600" fill="#cf222e" text-anchor="middle">desligado</text>
+<text x="1110" y="360" font-size="11.5" font-weight="600" fill="#1a7f37" text-anchor="middle">novo master</text>
+<circle cx="1110" cy="200" r="17" fill="#ffffff"/>
+<path d="M1097 187L1123 213M1123 187L1097 213" fill="none" stroke="#cf222e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" stroke-opacity="1"/>
+<text x="960" y="388" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">O R2 assume o gateway 10.10.10.1 (mesmo MAC)</text>
+<text x="960" y="405" font-size="12.5" font-weight="400" fill="#1f2328" text-anchor="start">e o OSPF leva a rota para a VPN.</text>
+<text x="960" y="422" font-size="12.5" font-weight="600" fill="#57606a" text-anchor="start">Medido: 3,4 s. Na volta do R1: 0 s</text>
+<text x="960" y="439" font-size="12.5" font-weight="600" fill="#57606a" text-anchor="start">(preempção do VRRP).</text>
+</svg>
